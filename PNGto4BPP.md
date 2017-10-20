@@ -11,6 +11,6 @@
       </li>
     </ul>
   </li>
-  <li>File name for where to save the <code>.spr</code></li>
+  <li>File name for where to save the <code>.spr</code> (defaults to <code>"filename" (exported).spr</code>)</li>
   <li>Convert!</li>
 </ul>
