@@ -1,3 +1,4 @@
+<img align="right" src="images/palette-from-block.png" />
 * Reads in a `.png` with at most 16 unique colors and can read in an optional palette file
   * Palette options
     * ASCII-formatted `.pal` (See [examples](../tree/master/PNGto4BPP/Example%20palettes) for GIMP, Graphics Gale, Paint.NET)
