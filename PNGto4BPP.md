@@ -1,5 +1,5 @@
 <img align="right" src="images/palette-from-block.png" />
-<a href="../releases">PNGto4BPP Releases</a><br />
+<a href="../releases">ALttPNG Releases</a><br />
 <br />
 <ul>
   <li>Reads in a <code>.png</code> with at most 16 unique colors and can read in an optional palette file
