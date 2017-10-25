@@ -1,3 +1,4 @@
+[ALttPNG Releases](../releases)
 * Reads in a `.spr`, applies different visual filters, saves as new file
 * Filters
   * Static
