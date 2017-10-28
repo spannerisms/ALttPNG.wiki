@@ -1,4 +1,8 @@
-[ALttPNG Releases](../releases)
+* [ALttPNG Releases](../releases)
+* [PNGto4BPP Source](../../PNGto4BPP)
+
+<br />
+
 * Reads in a `.spr`, applies different visual filters, saves as new file
 * Filters
   * Static
