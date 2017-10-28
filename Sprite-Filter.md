@@ -1,5 +1,5 @@
 * [ALttPNG Releases](../releases)
-* [PNGto4BPP Source](../../PNGto4BPP)
+* [SpriteFilter Source](../../SpriteFilter)
 
 <br />
 
