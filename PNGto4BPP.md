@@ -1,4 +1,4 @@
-<table border="0" style="float:right;">
+<table border="0" align="right">
   <tr>
     <td><img align="right" src="images/palette-from-block-v2.png" /></td>
   </tr>
