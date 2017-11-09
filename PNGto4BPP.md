@@ -1,4 +1,17 @@
-<img align="right" src="images/palette-from-block.png" />
+<table border="0" style="float:right;">
+  <tr>
+    <td><img align="right" src="images/palette-from-block-v2.png" /></td>
+  </tr>
+  <tr>
+    <th><code>.spr</code> v2 (<i>current</i>)</th>
+  </tr>
+  <tr>
+    <td><img align="right" src="images/palette-from-block-v1.png" /></td>
+  </tr>
+  <tr>
+    <th><code>.spr</code> v1 (<i>deprecated</i>)</th>
+  </tr>
+</table>
 <ul>
   <li><a href="../releases">ALttPNG Releases</a></li>
   <li><a href="../../PNGto4BPP">PNGto4BPP Source</a></li>
