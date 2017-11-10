@@ -4,7 +4,7 @@
     <th><img src="images/palette-from-block-v2.png" /></th>
   </tr>
   <tr>
-    <th><code>.spr</code> v2 (<i>current</i>)</th>
+    <th><code>ZSPR v1.0</code> (<i>current</i>)</th>
   </tr>
   <tr>
     <th><img src="images/palette-from-block-v1.png" /></th>
