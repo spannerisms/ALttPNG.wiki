@@ -267,6 +267,15 @@
 | <img src="https://placehold.it/16/901830?text=+" /><!-- Sleeves -->
 | <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
 |}
+* Common
+** 0: Transparent, 1: Eyes, 2: Belt, 3: Dk Face, 4: Lt Face, 5: Inkline, 6: Hat Trim, 7: Mouth, 8: Hair
+** 9: Dk Tunic, A/10: Lt Tunic, B/11: Dk Hat, C/12: Lt Hat, E/14: Sleeves, 15/F: Water Ripples
+* Green Mail
+** D/13: Hands
+* Blue Mail
+** D/13: Power Glove
+* Red Mail
+** D/13: Titans' Mitts
 
 {|
 |-
@@ -355,3 +364,12 @@
 | <img src="https://placehold.it/16/901830?text=+" /><!-- Sleeves -->
 | <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
 |}
+* Common
+** 0: Transparent, 1: Eyes, 2: Belt, 3: Dk Face, 4: Lt Face, 5: Inkline, 6: Hat Trim, 7: Mouth, 8: Hair
+** 9: Dk Tunic, A/10: Lt Tunic, B/11: Dk Hat, C/12: Lt Hat, E/14: Sleeves, 15/F: Water Ripples
+* Green Mail
+** D/13: Hands
+* Blue Mail
+** D/13: Power Glove
+* Red Mail
+** D/13: Titans' Mitts
