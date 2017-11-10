@@ -9,5 +9,10 @@
 * Export SPR
 * See Finalization Procedure below
 
-= Finalization =
+= PNGto4BPP =
+== v1.3 and lower ==
+* Export SPR
+* See Finalization Procedure below
+
+= Finalization Procedure =
 * Use [https://github.com/sosuke3/ZSpriteTools/releases ZSpriteTools] to update <code>.spr</code> to <code>ZSPR 1.0</code> specification
