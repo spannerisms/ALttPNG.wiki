@@ -1,0 +1,1 @@
+<p align="center">[[PNGto4BPP]] | [[Sprite Animator]] | [[Sprite Filter]]</p>
