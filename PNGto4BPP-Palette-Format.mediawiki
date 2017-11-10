@@ -1,0 +1,357 @@
+== PNGto4BPP Palette Format ==
+=== <code>ZSPR 1.0</code> ===
+{|
+|-
+! colspan="18" | New <code>.spr</code> format (<code>ZSPR 1.0</code>)
+|-
+! Mail Level !! 0 !! 1 !! 2 !! 3 !! 4 !! 5 !! 6 !! 7 !! 8 !! 9 !! A !! B !! C !! D !! E !! F !! Compiled
+|-
+| Green Mail
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/389068?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/40d870?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/509010?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/78b820?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/885828?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+| rowspan="4" | <img src="https://github.com/fatmanspanda/ALttPNG/wiki/images/link-palette-zspr-1-2000.png" /><br /><img src="https://github.com/fatmanspanda/ALttPNG/wiki/images/link-palette-zspr-1-1.png" />
+|-
+| Blue Mail
+| <img src="https://placehold.it/16/b8b8a8?text=+" /><!-- Power Glove -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/0060d0?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/88a0e8?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/c0a048?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/f8d880?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/c86020?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Red Mail
+| <img src="https://placehold.it/16/b0d8a8?text=+" /><!-- Titans' Mitts -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/b81020?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/f05888?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/9878d8?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/c8a8f8?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/388840?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Bunny
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/389068?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/40d870?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/509010?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/78b820?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/f098a8?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/901830?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|}
+* Common
+** 1: Eyes, 2: Belt, 3: Dk Face, 4: Lt Face, 5: Inkline, 6: Hat Trim, 7: Mouth, 8: Hair
+** 9: Dk Tunic, A/10: Lt Tunic, B/11: Dk Hat, C/12: Lt Hat, D/13: Hands, E/14: Sleeves, 15/F: Water Ripples
+* Green Mail
+** 0: Transparent
+* Blue Mail
+** 0: Power Glove
+* Red Mail
+** 0: Titans' Mitts
+
+{|
+|-
+! colspan="10" | New 8x8 Palette Block format ([https://github.com/fatmanspanda/ALttPNG/releases PNGto4BPP 1.4+])
+|-
+! Mail Level !! 0 !! 1 !! 2 !! 3 !! 4 !! 5 !! 6 !! 7 !! Compiled
+|-
+| Green Mail
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| rowspan="8" | <img src="https://github.com/fatmanspanda/ALttPNG/wiki/images/link-palette-zspr-1-8x8-2000.png" /><br /><img src="https://github.com/fatmanspanda/ALttPNG/wiki/images/link-palette-zspr-1-8x8-1.png" />
+|-
+| Green Mail
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/389068?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/40d870?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/509010?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/78b820?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/885828?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Blue Mail
+| <img src="https://placehold.it/16/b8b8a8?text=+" /><!-- Power Glove -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+|-
+| Blue Mail
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/0060d0?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/88a0e8?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/c0a048?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/f8d880?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/c86020?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Red Mail
+| <img src="https://placehold.it/16/b0d8a8?text=+" /><!-- Titans' Mitts -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+|-
+| Red Mail
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/b81020?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/f05888?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/9878d8?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/c8a8f8?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/388840?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Bunny
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+|-
+| Bunny
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/389068?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/40d870?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/509010?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/78b820?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/f098a8?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/901830?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|}
+* Common
+** 1: Eyes, 2: Belt, 3: Dk Face, 4: Lt Face, 5: Inkline, 6: Hat Trim, 7: Mouth, 8: Hair
+** 9: Dk Tunic, A/10: Lt Tunic, B/11: Dk Hat, C/12: Lt Hat, D/13: Hands, E/14: Sleeves, 15/F: Water Ripples
+* Green Mail
+** 0: Transparent
+* Blue Mail
+** 0: Power Glove
+* Red Mail
+** 0: Titans' Mitts
+
+<hr />
+=== Old <code>.spr</code> format ===
+{|
+|-
+! colspan="18" | Old <code>.spr</code> format
+|-
+! Mail Level !! 0 !! 1 !! 2 !! 3 !! 4 !! 5 !! 6 !! 7 !! 8 !! 9 !! A !! B !! C !! D !! E !! F !! Compiled
+|-
+| Green Mail
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/389068?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/40d870?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/509010?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/78b820?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/885828?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+| rowspan="4" | <img src="https://github.com/fatmanspanda/ALttPNG/wiki/images/link-palette-oldspr-2000.png" /><br /><img src="https://github.com/fatmanspanda/ALttPNG/wiki/images/link-palette-oldspr-1.png" />
+|-
+| Blue Mail
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/0060d0?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/88a0e8?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/c0a048?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/f8d880?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/c86020?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Red Mail
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/b81020?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/f05888?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/9878d8?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/c8a8f8?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/388840?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Bunny
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/389068?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/40d870?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/509010?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/78b820?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/f098a8?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/901830?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|}
+
+{|
+|-
+! colspan="9" | Old 8x8 Palette Block format ([https://github.com/fatmanspanda/ALttPNG/releases/tag/v1.3 PNGto4BPP 1.3] and lower)
+|-
+! Mail Level !! 0 !! 1 !! 2 !! 3 !! 4 !! 5 !! 6 !! 7
+|-
+| Green Mail
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+| rowspan="8" | <img src="https://github.com/fatmanspanda/ALttPNG/wiki/images/link-palette-oldspr-8x8-2000.png" /><br /><img src="https://github.com/fatmanspanda/ALttPNG/wiki/images/link-palette-oldspr-8x8-1.png" />
+|-
+| Green Mail
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/389068?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/40d870?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/509010?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/78b820?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/885828?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Blue Mail
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+|-
+| Blue Mail
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/0060d0?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/88a0e8?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/c0a048?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/f8d880?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/c86020?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Red Mail
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+|-
+| Red Mail
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/b81020?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/f05888?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/9878d8?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/c8a8f8?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/e09050?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/388840?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|-
+| Bunny
+| <img src="https://placehold.it/16/000000?text=+" /><!-- Transparent -->
+| <img src="https://placehold.it/16/f8f8f8?text=+" /><!-- Eyes -->
+| <img src="https://placehold.it/16/f0d840?text=+" /><!-- Belt -->
+| <img src="https://placehold.it/16/b86820?text=+" /><!-- Dk Face -->
+| <img src="https://placehold.it/16/f0a068?text=+" /><!-- Lieutenant Face -->
+| <img src="https://placehold.it/16/282828?text=+" /><!-- Inkline -->
+| <img src="https://placehold.it/16/f87800?text=+" /><!-- Hat Trim -->
+| <img src="https://placehold.it/16/c01820?text=+" /><!-- Mouth -->
+|-
+| Bunny
+| <img src="https://placehold.it/16/e860b0?text=+" /><!-- Hair -->
+| <img src="https://placehold.it/16/389068?text=+" /><!-- Dk Tunic -->
+| <img src="https://placehold.it/16/40d870?text=+" /><!-- Lieutenant Tunic -->
+| <img src="https://placehold.it/16/509010?text=+" /><!-- Dk Hat -->
+| <img src="https://placehold.it/16/78b820?text=+" /><!-- Lieutenant Hat -->
+| <img src="https://placehold.it/16/f098a8?text=+" /><!-- Hands -->
+| <img src="https://placehold.it/16/901830?text=+" /><!-- Sleeves -->
+| <img src="https://placehold.it/16/c080f0?text=+" /><!-- Water Ripples -->
+|}
