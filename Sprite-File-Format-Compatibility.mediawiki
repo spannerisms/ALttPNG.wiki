@@ -1,0 +1,111 @@
+<table border="0">
+  <tr>
+    <th>&nbsp;</th>
+    <th colspan="2"><code>SPR</code></th>
+    <th colspan="2"><code>ZSPR 1.0</code></th>
+    <th colspan="2"><code>PNG</code></th>
+    <th colspan="2" title="Potentially GIMP, Graphics Gale or Paint.NET">ASCII Palette</th>
+    <th colspan="2" title="YY-CHR">Binary Palette</th>
+    <th colspan="2" title="PNGto4BPP">[[PNGto4BPP Palette Format|8x8 Palette]]</th>
+    <th title="Sprite Name, Author Name, Author Name (short)">Sprite/Author Metadata</th>
+    <th colspan="2" title="YY-CHR or ZSPriteTools">Raw Image Data</th>
+    <th colspan="2" title="YY-CHR or ZSPriteTools">Raw Palette Data</th>
+    <th colspan="2">Patch to ROM</th>
+  </tr>
+  <tr>
+    <th>Program</th>
+    <th>In</th>
+    <th>Out</th>
+    <th>In</th>
+    <th>Out</th>
+    <th>In</th>
+    <th>Out</th>
+    <th>In</th>
+    <th>Out</th>
+    <th>In</th>
+    <th>Out</th>
+    <th>In</th>
+    <th>Out</th>
+    <th>&nbsp;</th>
+    <th>In</th>
+    <th>Out</th>
+    <th>In</th>
+    <th>Out</th>
+    <th><code>SPR</code></th>
+    <th><code>ZSPR</code></th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/miketrethewey/PaletteCreator/wiki">PaletteCreator</a></td>
+    <td colspan="2" align="center">4.1, 4.1.7+</td>
+    <td colspan="2" align="center">4.1.7+</td>
+    <td>&nbsp;</td>
+    <td align="center">4.1+</td>
+    <td colspan="2" align="center">4.1+</td>
+    <td colspan="2" align="center">4.1.8+</td>
+    <td colspan="2">&nbsp;</td>
+    <td>&nbsp;</td>
+    <td colspan="4">&nbsp;</td>
+    <td align="center">4.1</td>
+    <td align="center">4.1.7+</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/fatmanspanda/ALttPNG/wiki">PNGto4BPP</a></td>
+    <td colspan="2" align="center">1.3</td>
+    <td colspan="2" align="center">1.4+</td>
+    <td align="center">1.3+</td>
+    <td align="center">✖️</td>
+    <td align="center">1.3+</td>
+    <td align="center">✖️</td>
+    <td align="center">1.3+</td>
+    <td align="center">✖️</td>
+    <td align="center">1.3+</td>
+    <td>&nbsp;</td>
+    <td align="center">1.4+</td>
+    <td colspan="4" align="center">✖️</td>
+    <td align="center">1.3</td>
+    <td align="center">1.4+</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/fatmanspanda/ALttPNG/wiki">SpriteAnimator</a></td>
+    <td colspan="2" align="center">✖️</td>
+    <td colspan="2" align="center">1.4+</td>
+    <td colspan="6" align="center">✖️</td>
+    <td colspan="2">&nbsp;</td>
+    <td align="center">✖️</td>
+    <td colspan="4" align="center">✖️</td>
+    <td colspan="2" align="center">✖️</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/fatmanspanda/ALttPNG/wiki">SpriteFilter</a></td>
+    <td colspan="2" align="center">1.3</td>
+    <td colspan="2" align="center">1.4+</td>
+    <td colspan="6" align="center">✖️</td>
+    <td colspan="2">&nbsp;</td>
+    <td align="center">✖️</td>
+    <td colspan="4" align="center">✖️</td>
+    <td colspan="2" align="center">✖️</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/sosuke3/ZSpriteTools/releases">ZSpriteTools</a></td>
+    <td colspan="4" align="center">1.0.32+</td>
+    <td colspan="6">&nbsp;</td>
+    <td colspan="2">&nbsp;</td>
+    <td align="center">1.0.32+</td>
+    <td colspan="2" align="center">1.0.32+</td>
+    <td colspan="2" align="center">1.0.32+<br /><code>.rawpalette</code></td>
+    <td colspan="2">&nbsp;</td>
+  </tr>
+  <tr>
+    <td><a href="http://alttpspriteswapper.azurewebsites.net/">Sosuke's SpriteSwapper</a></td>
+    <td align="center">✔️</td>
+    <td>&nbsp;</td>
+    <td align="center">✖️</td>
+    <td>&nbsp;</td>
+    <td colspan="6" align="center">✖️</td>
+    <td colspan="2">&nbsp;</td>
+    <td align="center">✖️</td>
+    <td colspan="4" align="center">✖️</td>
+    <td align="center">✔️</td>
+    <td align="center">✖️</td>
+  </tr>
+</table>

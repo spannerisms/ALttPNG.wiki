@@ -1,6 +1,6 @@
 <ul>
-  <li><a href="../releases">ALttPNG Releases</a></li>
-  <li><a href="../../PNGto4BPP">PNGto4BPP Source</a></li>
+  <li><a href="/fatmanspanda/ALttPNG/releases">ALttPNG Releases</a></li>
+  <li><a href="/fatmanspanda/PNGto4BPP">PNGto4BPP Source</a></li>
 </ul>
 <br />
 <ul>
@@ -8,9 +8,9 @@
     <ul>
       <li>Palette options
         <ul>
-          <li>ASCII-formatted <code>.pal</code> (See <a href="../../PNGto4BPP/tree/master/examples/palettes/">examples</a> for GIMP (includes Krita), Graphics Gale, Paint.NET)</li>
+          <li>ASCII-formatted <code>.pal</code> (See <a href="/fatmanspanda/PNGto4BPP/tree/master/examples/palettes/">examples</a> for GIMP (includes Krita), Graphics Gale, Paint.NET)</li>
           <li>Binary-formatted <code>.pal</code> (For YY-CHR)</li>
-          <li>Read the last block in a the <code>.png</code> for an 8x8 arrangement of the intended indexed palette</li>
+          <li>Read the last block in a the <code>.png</code> for an 8x8 arrangement of the intended indexed palette (<a href="/fatmanspanda/ALttPNG/wiki/PNGto4BPP Palette Format">example</a>)</li>
         </ul>
       </li>
     </ul>
