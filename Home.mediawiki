@@ -1,7 +1,7 @@
 ==Guides==
 # [[Image tools]]
 # [[Making a palette]]
-# [[Templating a sprite sheet]]
+# [[Drawing your sprite sheet]]
 # [[Exporting your finished sprite]]
 # [[Testing your sprite]]
 # [[Submitting to VT rando]]
