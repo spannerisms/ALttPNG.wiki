@@ -35,7 +35,7 @@ For reasons unbeknownst, several NPC sprites share the same palette loaded into 
 | Least important NPC color. Not paired with any color that should clash with any other color.
 |-
 | <img src="images/Palette color 3.png" />
-| rowspan="2" | Only change these colors when you're changing the skin color of a sprite. Ideally, it should be a skin color that humans can have. Make sure color 4 is a darker shade of 3.
+| rowspan="2" | Only change these colors when you're changing the skin color of a sprite. Ideally, it should be a skin color that humans can have. Make sure color 3 is a darker shade of 4.
 |-
 | <img src="images/Palette color 4.png" />
 |-
