@@ -10,6 +10,6 @@ Once your sprite is marked as finished, it will be noticed and eventually tested
 
 Sprite testing is done by a small team of volunteers, which is overseen by the community development team. Each sprite requires approval from 2 separate testers other than the creator. Once approved, a community development team member will sign off on the sprite. Any sprite that has been approved and signed off on will be submitted to the core dev team near the release date of a logic update.
 
-If there are any concerns with your sprite, you will be approached by the sprite tester to discuss any changes. These changes fall into two categories:
+If there are any concerns with your sprite, you will be approached by the sprite tester to discuss changes. These changes fall into two categories:
 * '''Technical issues:''' animation or visual errors that usually demand fixing. This can include missing pixels or wrong colors.
 * '''Stylistic feedback:''' areas of design that the tester feels could be improved. This usually includes specific feedback such as, "''What if the bunny sprite were &lt;this&gt;?''" This feedback is meant as collaboration, and you are free to reject the ideas if you're happy with your sprite's current form.
