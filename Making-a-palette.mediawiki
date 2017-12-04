@@ -1,7 +1,7 @@
 When making a new sprite, you will need to consider your palette—the colors used by the game to display your sprite.
 
 ==Overview==
-Link has 4 palettes of 15 colors each: one for each mail, and one for bunny form. As a spriter, you will be including one extra color to store extra information used later.
+Link has 4 palettes of 15 colors each: one for each mail, and one for bunny form. As a spriter, you will be including one extra color to store information used later.
 
 <img src="images/Palette map.png" />
 
