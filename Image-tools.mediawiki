@@ -1,0 +1,25 @@
+There are countless tools that can be used to make a sprite, with the only criterion being that they are able to export an image as a <code>PNG</code> file. This article serves as an index for guides to popular image editing tools in the spriting community.
+
+{|
+! Editor !! Guide !! Functionality !! Subscription
+|-
+| [https://www.gimp.org GIMP]
+| [[Spriting with GIMP|Guide]]
+| General purpose image manipulation
+| Free
+|-
+| [https://graphicsgale.com/us/ GraphicsGale]
+| [[Spriting with GraphicsGale|Guide]]
+| Spriting
+| Free
+|-
+| [https://www.getpaint.net Paint.NET]
+| [[Spriting with Paint.NET|Guide]]
+| General purpose image manipulation
+| Free
+|-
+| [http://www.adobe.com/products/photoshop.html PhotoShop]
+| [[Spriting with PhotoShop|Guide]]
+| General purpose image manipulation
+| $10/mo.
+|}
