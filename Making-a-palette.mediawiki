@@ -22,7 +22,7 @@ The meta-colors labelled <code>G</code> and <code>M</code> are overwrite values 
 The meta-color in the bunny palette is unused and will not affect anything.
 
 ==Shared colors==
-For reasons unbeknownst, several NPC sprites share the same palette loaded into VRAM as link. This means changing one of these shared colors will affect a small handful of things that aren't actually Link. While these colors can be changed, it is best to avoid doing so; and if they must be changed, you need to take care to not completely mess up the NPCs.
+For reasons unbeknownst, several NPC sprites share the same palette loaded into VRAM as Link. This means changing one of these shared colors will affect a small handful of things that aren't actually Link. While these colors can be changed, it is best to avoid doing so; and if they must be changed, you need to take care to not completely mess up the NPCs.
 
 :''[http://alttp.mymm1.com/sprites/maidens/?sprite=link&skin=green#000vvvur8nd4ukd555vf0o34tcm7id8reai2fn4siahb5ogu Click here for a tool that creates and reads palettes and includes a preview of sprites that share Link's palette.]
 {|
