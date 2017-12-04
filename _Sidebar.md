@@ -1,9 +1,22 @@
-<b>PNGto4BPP Palette format</b>
 <table border="0">
+  <caption>Sprite guides</caption>
   <tr>
-    <th><img src="images/palette-from-block-v2.png" /></th>
+    <td>[[Image tools]]</td>
   </tr>
   <tr>
-    <th><code>ZSPR v1.0</code> (<i>current</i>)</th>
+    <td>[[Making a palette]]</td>
   </tr>
+  <tr>
+    <td>[[Drawing your sprite sheet]]</td>
+  </tr>
+  <tr>
+    <td>[[Exporting your finished sprite]]</td>
+  </tr>
+  <tr>
+    <td>[[Testing your sprite]]</td>
+  </tr>
+  <tr>
+    <td>[[Submitting to VT rando]]</td>
+  </tr>
+
 </table>
