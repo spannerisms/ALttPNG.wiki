@@ -1,0 +1,52 @@
+When making a new sprite, you will need to consider your palette—the colors used by the game to display your sprite.
+
+==Overview==
+Link has 4 palettes of 15 colors each: one for each mail, and one for bunny form. As a spriter, you will be including one extra color to store information used later.
+
+<img src="images/Palette map.png" />
+
+Each palette has 1 meta-color and 15 sprite colors. When Link obtains a mail upgrade or changes to/from bunny form, the game looks for the appropriate new palette and loads it into VRAM. As such, every color corresponds to exactly 1 other color in each mail palette. For example, the green at index <code>9</code> will always become the blue at index <code>9</code> when Link receives blue mail; and it will become the red when he receives red mail. This applies to all 15 colors. Even though in the vanilla palette, index <code>F</code> always contains purple, the purple is reloaded each time the game makes its palette swaps.
+
+The meta-color labelled <code>0</code> is an explicitly transparent pixel. While every pixel holding a color not used by your palettes will be deleted, this color is marked as such specifically.
+::'''Question: ''Can I use black to make something transparent in one mail but not another?'''''
+:::''Answer: '''No.''' Transparency is defined by the index, not the color. A pixel is either visible for all mails, or visible for none.''
+
+The meta-colors labelled <code>G</code> and <code>M</code> are overwrite values for lift upgrades. When Link obtains the power gloves or titans mitts, the indices <code>Green-D</code>, <code>Blue-D</code>, and <code>Red-D</code> will be completely replaced with the colors <code>G</code> or <code>M</code>, respectively. Glove colors overwrite the palette ''after'' a mail does; as such, the colors you place directly at index <code>D</code> will only appear with 0 lift upgrades.
+::'''Question: ''Can I still make the hands progressive with mail?'''''
+:::''Answer: '''Yes, but''' the progression will not be visible once a lift upgrade is received. You will need to keep this in mind when picking your palette, but it is perfectly valid and acceptable to have 2 different progressions.''
+::'''Question: ''Can I use this as an extra color if I don't care about gloves?'''''
+:::''Answer: '''Yes, but''' you can only do this for a color that will be the same across all mails. By setting indices <code>G</code> and <code>M</code> to the same color as index <code>D</code>, you will essentially cancel out the color change, giving you an extra index available.''
+::'''Question: ''Can I make more than one color change with lift upgrades?'''''
+:::''Answer: '''No.'''''
+:
+The meta-color in the bunny palette is unused and will not affect anything.
+
+==Shared colors==
+For reasons unbeknownst, several NPC sprites share the same palette loaded into VRAM as Link. This means changing one of these shared colors will affect a small handful of things that aren't actually Link. While these colors can be changed, it is best to avoid doing so; and if they must be changed, you need to take care to not completely mess up the NPCs.
+
+:''[http://alttp.mymm1.com/sprites/maidens/?sprite=link&skin=green#000vvvur8nd4ukd555vf0o34tcm7id8reai2fn4siahb5ogu Click here for a tool that creates and reads palettes and includes a preview of sprites that share Link's palette.]
+{|
+! Color !! When to change it
+|-
+| <img src="images/Palette color 1.png" />
+| Essentially never. White is used for NPC eye colors and various detail.
+|-
+| <img src="images/Palette color 2.png" />
+| Least important NPC color. Not paired with any color that should clash with any other color.
+|-
+| <img src="images/Palette color 3.png" />
+| rowspan="2" | Only change these colors when you're changing the skin color of a sprite. Ideally, it should be a skin color that humans can have. Make sure color 3 is a darker shade of 4.
+|-
+| <img src="images/Palette color 4.png" />
+|-
+| <img src="images/Palette color 5.png" />
+| Literally never. Black is used as an outline
+|-
+| <img src="images/Palette color 6.png" />
+| rowspan="2" | Similarly to colors 3 and 4, these two colors should work well together. Making 7 a darker shade of 6 is always a safe bet. Unlike colors 3 and 4, these aren't skin colors, and so can be any set of matching colors.
+|-
+| <img src="images/Palette color 7.png" />
+|}
+
+==5:5:5==
+The color palettes in Link to the Past allot 15 bits to each color, or 5 bytes for each of red, green, and blue. This is in contrast to the 24-bit true color that most image editors default to. While HEX color coordinates can range from 0 to 255, the SNES 5:5:5 colors range from 0 to 31. This is equivalent to rounding each number down to the nearest multiple of 8. For example, if you had the color <code>rgb(153,80,68)</code> in your palette, it will be changed to <code>rgb(152,80,64)</code> at some point in the process. These numbers always round down.
