@@ -66,6 +66,7 @@ The important setting to enable is '''Hard edge'''. As explained above, this wil
 
 Anti-erase exists as a way to bring back erased pixels, but its usage is generally limited.
 
+----
 ====Bucket====
 <img align="left" src="images/GIMP/Bucket tool.png" />
 The bucket tool is your simple "make everything one color" tool. It is most useful when combined with selection tools. When using selection tools, you may also want to have your bucket set to "Fill whole selection", which can be enabled while holding down the Shift key.
