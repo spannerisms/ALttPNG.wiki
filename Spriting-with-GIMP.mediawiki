@@ -55,7 +55,6 @@ The pencil tool is what you'll be using to draw the majority of your sprite. To 
 
 The pencil tool should not be confused with the paintbrush tool. They are very similar, but with an important difference: the pencil tool always operates with a hard edge. Hard edge means that all pixels drawn will be drawn with exactly the same opacity. With the paintbrush, transparency is added to outer pixels, which is not desirable.
 
-<br /><br /><br /><br /><br />
 ----
 ====Eraser====
 <img align="left" src="images/GIMP/Eraser tool.png" />
