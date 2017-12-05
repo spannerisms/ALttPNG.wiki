@@ -1,0 +1,162 @@
+::''To download GIMP, click [https://www.gimp.org/ here].''
+GIMP is a powerful, open-source image manipulation program. While its tools expand well beyond the scope of spriting, it still includes the tools necessary for working with pixel art. This guide covers the specific tools you will most likely use.
+
+__NOTOC__
+==Tool box tools==
+===Common settings===
+; Finding Similar Colors/Selection
+;: These settings determine how tools go about finding pixels to include selections.
+;:; Fill/Select transparent areas
+;:;: This determines if the selection will include fully transparent pixels (an alpha level of 0). Enabling this option will depend on what you're planning next.
+;:; Sample merged
+;:;: This determines whether the selection algorithm will look at every visible layer, or only the active layer. For the most part, you will likely want to leave this disabled; however, enabling it may be useful for selection tools.
+;:; Threshold
+;:;: This determines how strictly they need to match. You will want to leave this at '''0.0''', which means only exact matches are included.
+;:; Fill/Select by
+;:;: This determines what algorithm the selection process uses. You will want to leave this at '''Composite''', for full color value.
+
+----
+===Drawing tools===
+====Drawing tool settings====
+; Mode
+;: The method used to set pixels. You will want to leave this at '''Normal''', which means all drawn pixels are drawn directly over the selected layer.
+; Opacity
+;: The level of transparency added to drawn pixels. You will want to leave this at '''100.0''', full opaqueness.
+; Size
+;: This determines the size of your selected brush. For the most part, you will want to leave this at '''1.00'''. More information on using size can be found in the Copy/Paste section.
+
+These settings are generally not useful in spriting, and you should leave them at these default values.
+{|
+|+ '''Useless settings'''
+! Setting
+! Default
+|-
+| Aspect Ratio || 0.00
+|-
+| Angle || 0.00
+|-
+| Dynamics || Pressure Opacity
+|-
+| Apply Jitter || Disabled
+|-
+| Smooth stroke || Disabled
+|-
+| Incremental || Disabled
+|-
+|}
+
+----
+====Pencil====
+
+<img align="left" src="images/GIMP/Pencil tool.png" />
+<img align="right" src="images/GIMP/Pixel brush.png" />
+<img align="right" src="images/GIMP/Pencil settings.png" />
+The pencil tool is what you'll be using to draw the majority of your sprite. To draw pixel-by-pixel, you will want to find the Pixel brush, which, by default, is the second brush shown in the brush dialog (see images to the right). Once selected, change the size of your brush to '''1.00'''. This is the minimum possible value, so you can simply click within the bar and drag your mouse to the far left.
+
+The pencil tool should not be confused with the paintbrush tool. They are very similar, but with an important difference: the pencil tool always operates with a hard edge. Hard edge means that all pixels drawn will be drawn with exactly the same opacity. With the paintbrush, transparency is added to outer pixels, which is not desirable.
+
+<br /><br /><br /><br /><br />
+----
+====Eraser====
+<img align="left" src="images/GIMP/Eraser tool.png" />
+<img align="right" src="images/GIMP/Eraser settings.png" />
+The eraser tool will be your pixel remover. It's not quite an undo button, because fine-tuning doesn't mean you made a mistake. By default, all tools share the same brush, so your eraser will likely be on the correct brush settings once you have set your pencil.
+
+The important setting to enable is '''Hard edge'''. As explained above, this will draw all pixels with the same opacity.
+
+Anti-erase exists as a way to bring back erased pixels, but its usage is generally limited.
+
+====Bucket====
+<img align="left" src="images/GIMP/Bucket tool.png" />
+The bucket tool is your simple "make everything one color" tool. It is most useful when combined with selection tools. When using selection tools, you may also want to have your bucket set to "Fill whole selection", which can be enabled while holding down the Shift key.
+----
+===Selection tools===
+====Selection tool settings====
+For the most part, you will actually want all of your selection tools to be on the exact same settings.
+<img align="right" src="images/GIMP/Selection settings.png" />
+; Mode
+;: Mode determines how the selection made will interact with your current selection. You can switch between these by clicking their icon, or by holding down a hot key when starting the selection.
+;:; Normal
+;:;: ''(Hot key: None)'' — The selection made will replace your current selection.
+;:; Add
+;:;: ''(Hot key: Shift)'' — The selection made will be added to your current selection.
+;:; Subtract
+;:;: ''(Hot key: Ctrl)'' — The selection made will be removed from your current selection.
+;:; Intersect
+;:;: ''(Hot key: Ctrl+Shift)'' — Your new selection will by anywhere that the selection made overlaps with your current selection.
+
+These settings are generally not useful in spriting, and you should leave them at these default values.
+{|
+|+ '''Useless settings'''
+! Setting
+! Default
+|-
+| Anti-aliasing || Disabled
+|-
+| Feather edges || Disabled
+|}
+
+----
+====Rectangle select====
+<img align="left" src="images/GIMP/Rectangle tool.png" />
+As sprites are composed of rectangular blocks, it's no surprise that this tool will be valuable for selecting specific cells, especially for copy/paste.
+
+This tool includes a handful of other options, mostly to configure the area selected. Using these options will be left to your preference.
+
+----
+====Fuzzy select====
+<img align="left" src="images/GIMP/Wand tool.png" />
+Fuzzy select, also known as the "magic wand", is a tool which selects an area of similar colors based on its configuration. With the settings suggested above, the magic wand will select all pixels of the exact same color that are directly touching (i.e. corners don't count).
+
+----
+====Select by color====
+<img align="left" src="images/GIMP/Color select tool.png" />
+Select by color is similar to the magic wand, except it removes the criterion of pixels needing to be adjacent. With the settings suggested above, select by color will select all pixels in your image of the exact same color, regardless of where they are.
+
+----
+====Color dropper====
+<img align="left" src="images/GIMP/Dropper tool.png" />
+The turkey baster is a useful tool for picking an exact color from another pixel to use. It is also useful for setting up palettes (explained in detail below).
+
+<br /><br />
+----
+===Transformation tools===
+====Move====
+<img align="left" src="images/GIMP/Move tool.png" />
+<img align="left" src="images/GIMP/Flip tool.png" />
+<img align="left" src="images/GIMP/Rotate tool.png" />
+These tools are useful for copying and transforming sprite cells. Each transformation tool is self documenting.
+
+The only information of note would be the recommended settings for the rotate tool:
+{|
+|+ '''Rotate tool settings'''
+! Setting
+! Default
+|-
+| Interpolation || None
+|-
+| Clipping || Adjust
+|}
+
+----
+==Palettes and colors==
+::''For specific information on palette format, see [[making a palette]].''
+<img align="right" src="images/GIMP/Using a palette.png" />
+<img align="left" src="images/GIMP/Add to palette.png" />
+Due to the strict color limitations imposed, you will likely want to keep track of the colors you use.
+
+# Open the palette editor by going to '''Windows→Dockable Dialogs→Palettes'''.
+# Right click anywhere to bring up the context menu and select '''New Palette'''. This will open a new dialog.
+# Switch to your color dropper tool and set the '''Pick Mode''' to '''Add to palette''' (see image to the left).
+# Give your palette a meaningful name in the first text field.
+# Select your 16 colors to work with (or 64 if you plan to use your palette's file for exporting).
+# Afterwards, set your dropper's pick mode back to "set foreground color".
+
+From here, you can change the foreground color you paint with simply by clicking the color in the palette. Palette colors may be adjusted by double clicking them. When doing so, it is recommended to use the select-by-color tool to update your sprite.
+
+Palettes are saved automatically when GIMP is closed, but you may also wish to save it periodically by clicking the floppy in the bottom-left corner of the dialog. The location of saved palettes can be viewed and changed by going to '''Edit→Preferences→Folders→Palettes'''.
+
+==Setting a grid==
+In addition to the sheet cutup layer you may have, it is suggested you add a grid of 8x8 squares to overlay your image. The grid configuration (shown below) can be opened by going to '''Window→Configure Grid...'''. The grid can be toggled on or off by going to '''View→Show Grid'''. Your grid configuration is stored with your image when it is saved as an <code>.xcf</code> file, but it will not be remembered when exporting to any other format. If you create sprites regularly, you may want to configure the default grid to your liking by going to '''Edit→Preferences→Default Grid'''.
+
+<img src="images/GIMP/Configure grid.png" />
