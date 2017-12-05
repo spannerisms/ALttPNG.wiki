@@ -1,5 +1,6 @@
 There are countless tools that can be used to make a sprite, with the only criterion being that they are able to export an image as a <code>PNG</code> file. This article serves as an index for guides to popular image editing tools in the spriting community.
 
+:''These guides only serve as instructions for application-specific tools. For general spriting instructions, see [[Drawing your sprite sheet]].''
 {|
 ! Editor !! Guide !! Functionality !! Subscription
 |-
