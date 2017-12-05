@@ -3,7 +3,7 @@ When making a new sprite, you will need to consider your palette—the colors us
 ==Overview==
 Link has 4 palettes of 15 colors each: one for each mail, and one for bunny form. As a spriter, you will be including one extra color to store information used later.
 
-<img src="images/Palette map.png" />
+<img src="images/Making a palette/Palette map.png" />
 
 Each palette has 1 meta-color and 15 sprite colors. When Link obtains a mail upgrade or changes to/from bunny form, the game looks for the appropriate new palette and loads it into VRAM. As such, every color corresponds to exactly 1 other color in each mail palette. For example, the green at index <code>9</code> will always become the blue at index <code>9</code> when Link receives blue mail; and it will become the red when he receives red mail. This applies to all 15 colors. Even though in the vanilla palette, index <code>F</code> always contains purple, the purple is reloaded each time the game makes its palette swaps.
 
@@ -28,24 +28,24 @@ For reasons unbeknownst, several NPC sprites share the same palette loaded into 
 {|
 ! Color !! When to change it
 |-
-| <img src="images/Palette color 1.png" />
+| <img src="images/Making a palette/Palette color 1.png" />
 | Essentially never. White is used for NPC eye colors and various detail.
 |-
-| <img src="images/Palette color 2.png" />
+| <img src="images/Making a palette/Palette color 2.png" />
 | Least important NPC color. Not paired with any color that should clash with any other color.
 |-
-| <img src="images/Palette color 3.png" />
+| <img src="images/Making a palette/Palette color 3.png" />
 | rowspan="2" | Only change these colors when you're changing the skin color of a sprite. Ideally, it should be a skin color that humans can have. Make sure color 3 is a darker shade of 4.
 |-
-| <img src="images/Palette color 4.png" />
+| <img src="images/Making a palette/Palette color 4.png" />
 |-
-| <img src="images/Palette color 5.png" />
+| <img src="images/Making a palette/Palette color 5.png" />
 | Literally never. Black is used as an outline
 |-
-| <img src="images/Palette color 6.png" />
+| <img src="images/Making a palette/Palette color 6.png" />
 | rowspan="2" | Similarly to colors 3 and 4, these two colors should work well together. Making 7 a darker shade of 6 is always a safe bet. Unlike colors 3 and 4, these aren't skin colors, and so can be any set of matching colors.
 |-
-| <img src="images/Palette color 7.png" />
+| <img src="images/Making a palette/Palette color 7.png" />
 |}
 
 ==5:5:5==
