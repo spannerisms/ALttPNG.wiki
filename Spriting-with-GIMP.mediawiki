@@ -156,6 +156,9 @@ From here, you can change the foreground color you paint with simply by clicking
 
 Palettes are saved automatically when GIMP is closed, but you may also wish to save it periodically by clicking the floppy in the bottom-left corner of the dialog. The location of saved palettes can be viewed and changed by going to '''Edit→Preferences→Folders→Palettes'''.
 
+==Copy/Paste==
+When copying sprite cells, they will be placed inside the selection, or roughly in the middle of your screen with no selection. By default, '''Ctrl+V''' will paste your clipboard as a floating selection. Floating selections have less freedom for editing, but may be moved freely. '''Ctrl+H''' will anchor (draw) the selection on the layer that was selected when the paste was made. To gain full control of your pasted selection, right-click it in the layers dialog and select '''To New Layer'''. This is the recommended way to transform a cell, as it will allow you to compare the transformation to the original side-by-side.
+
 ==Setting a grid==
 In addition to the sheet cutup layer you may have, it is suggested you add a grid of 8x8 squares to overlay your image. The grid configuration (shown below) can be opened by going to '''Window→Configure Grid...'''. The grid can be toggled on or off by going to '''View→Show Grid'''. Your grid configuration is stored with your image when it is saved as an <code>.xcf</code> file, but it will not be remembered when exporting to any other format. If you create sprites regularly, you may want to configure the default grid to your liking by going to '''Edit→Preferences→Default Grid'''.
 
