@@ -1,0 +1,15 @@
+There are countless ways to complete the process of drawing a full sprite sheet, and there is no single correct way. This article serves as a collection of tips and methods for going about the process.
+
+==Tools==
+* [https://github.com/fatmanspanda/ALttPNG/releases '''SpriteAnimator'''] - Sprite animation tool with various customizations and a cell lookup tool; ([https://github.com/fatmanspanda/SpriteAnimator/blob/master/README.md readme])
+* [https://github.com/sosuke3/ZSpriteTools/releases '''ZSpriteTools'''] - includes a sprite animation function
+
+==Tips==
+===Use Link as a base===
+When drawing a human sprite, using the vanilla Link sprite as a template is one of the easiest ways to follow the sprite sheet. Even if you plan on creating your sprite with a different body shape, copying Link's poses will ensure all of your animations will be generally correct.
+
+===Reuse your own work===
+Many of the Link sprite parts are similar to at least one other. Learn where can copy a cell to another with slight changes.
+
+===Work on one animation at a time===
+Almost every animation shares sprite parts with another. Make one animation look good, then move on to the next. You'll find animations you do later will be partially completed, and that will help you plan out how to draw the unfinished frames.
