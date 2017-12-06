@@ -6,6 +6,7 @@ Next, click on Custom-Grid, and select 16x16. (picture)
 Now Link has lines crossing his spritesheet, conveniently showing the barriers of the cells with the exceptions of a few animations. If the regular cells' barriers are crossed by a black line, as an example, that black line will intrude on the next cell. This can be seen most often with falling sprites.
 Now that your barriers are visible, let's take a look at your toolset.
 [(p)=picture]
+
 -Tools-
 
 -Drawing-
