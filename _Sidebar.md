@@ -1,7 +1,7 @@
 <table border="0">
   <caption>Sprite guides</caption>
   <tr>
-    <td>[[Image tools]]</td>
+    <td>[[Spriting tools]]</td>
   </tr>
   <tr>
     <td>[[Making a palette]]</td>
