@@ -5,10 +5,3 @@
 # [[Exporting your finished sprite]]
 # [[Testing your sprite]]
 # [[Submitting to VT rando]]
-
-==Links==
-* [[PNGto4BPP]]: Converts a `.png` to an ALttP `.spr`
-* [[Sprite Filter]]: Reads an `.spr` and applies one of many pre-defined filters
-* [[Sprite Animator]]: Reads an `.spr` and emulates different animations based on Link's original animations
-* [https://github.com/sosuke3/ZSpriteTools/releases ZSpriteTools]
-* [https://docs.google.com/spreadsheets/d/1oNx8IvLcugva0lCqP_VfdalsUppuMiVyFjwBrSGCTiE ZSPR 1.0 byte map and specification]
