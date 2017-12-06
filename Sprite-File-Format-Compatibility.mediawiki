@@ -6,7 +6,7 @@
     <th colspan="2"><code>PNG</code></th>
     <th colspan="2" title="Potentially GIMP, Graphics Gale or Paint.NET">ASCII Palette</th>
     <th colspan="2" title="YY-CHR">Binary Palette</th>
-    <th colspan="2" title="PNGto4BPP">[[PNGto4BPP Palette Format|8x8 Palette]]</th>
+    <th colspan="2" title="PNGto4BPP">[[8x8 block palette format|8x8 palette]]</th>
     <th title="Sprite Name, Author Name, Author Name (short)">Sprite/Author Metadata</th>
     <th colspan="2" title="YY-CHR or ZSPriteTools">Raw Image Data</th>
     <th colspan="2" title="YY-CHR or ZSPriteTools">Raw Palette Data</th>
