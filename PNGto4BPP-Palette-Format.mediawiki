@@ -1,5 +1,5 @@
 :''This article documents the specific nature of the format expected when extracting a palette from the last 8x8 block of an image. For documentation on the palette format in general, see [[making a palette]].''
-<img align="right" src="images/8x8 format/Last block.png" />
-To simply the process of converting a sprite, you can tell PNG readers to extract your sprite's palette from the bottom-right 8-by-8 block of pixels in the image. This is also known as <code>Cell AB-7; bottom-right</code>. This is a normally invisible block, but, for some odd reason, it actually appears during the tree-pull animation. To correct that, tools will delete the pixels in this block after reading them. The location of the block is shown in the image to the right, and an explanation is shown below.
 <img src="images/8x8 format/Last block format.png" />
+To simply the process of converting a sprite, you can tell PNG readers to extract your sprite's palette from the bottom-right 8-by-8 block of pixels in the image. This is also known as <code>Cell AB-7; bottom-right</code>. This is a normally invisible block, but, for some odd reason, it actually appears during the tree-pull animation. To correct that, tools will delete the pixels in this block after reading them. The location of the block is shown in the image below, and an explanation is shown above.
+<img src="images/8x8 format/Last block.png" />
 
