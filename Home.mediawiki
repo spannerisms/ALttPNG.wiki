@@ -1,5 +1,5 @@
 ==Guides==
-# [[Image tools]]
+# [[Spriting tools]]
 # [[Making a palette]]
 # [[Drawing your sprite sheet]]
 # [[Exporting your finished sprite]]
