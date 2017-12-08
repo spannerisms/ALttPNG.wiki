@@ -10,13 +10,6 @@
     <td>[[Drawing your sprite sheet]]</td>
   </tr>
   <tr>
-    <td>[[Exporting your finished sprite]]</td>
+    <td>[[Finishing, testing, and submitting your sprite]]</td>
   </tr>
-  <tr>
-    <td>[[Testing your sprite]]</td>
-  </tr>
-  <tr>
-    <td>[[Submitting to VT rando]]</td>
-  </tr>
-
 </table>
