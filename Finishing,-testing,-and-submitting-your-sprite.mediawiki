@@ -1,6 +1,8 @@
 ==Exporting==
 You will want to export your sprite periodically to test how it animates. Find a suitable [[spriting tools|spriting tool]] and import your image and palette (if you are using a separate palette file). You don't need to fill out the metadata when testing, but you should once your sprite is finished.
 
+When exporting, you will be creating a <code>ZSPR</code> (Zarby Sprite) file. These files contain information on the sprite, its palette, and the author. When sharing your sprite, you should be distributing it as this type of file. Distributing ROM files is a legal gray-area. Besides, almost 99% of the information in a randomizer ROM doesn't contain any information about the sprite; in fact, it won't even contain some of the metadata.
+
 ===Common export problems===
 ; Colors are missing
 ;: Make sure all colors match up with the palette exactly. Conversion tools will ignore any pixel that doesn't seem to fit the palette.
