@@ -2,6 +2,4 @@
 # [[Spriting tools]]
 # [[Making a palette]]
 # [[Drawing your sprite sheet]]
-# [[Exporting your finished sprite]]
-# [[Testing your sprite]]
 # [[Submitting to VT rando]]
