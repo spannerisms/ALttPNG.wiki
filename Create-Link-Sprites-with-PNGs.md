@@ -8,10 +8,10 @@
 1. ROM to patch - Use the Google (see “VT Generator Crash Course” for more information)
 1. Snes9x (emulator): <http://www.snes9x.com/downloads.php>
 
-##Optional Downloads
+## Optional Downloads
 1. Download SpriteAnimator to easily test your sprites without opening an emulator: <https://github.com/fatmanspanda/SpriteAnimator/releases>
 
-##Sprite Creation
+## Sprite Creation
 1. Let people know you’re working on a sprite! Add it to the “Sprites: In Progress” sheet here: <https://docs.google.com/spreadsheets/d/1tIDlgHgEiTTIOwNpaeTvaSxEUSuItPsm_Ay7KWWw5Mo/edit#gid=0>
 1. Open GIMP
 1. Open the .xcf file
