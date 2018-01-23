@@ -3,7 +3,7 @@ There are countless tools that can be used to make a sprite, with the only crite
 ==Sprite tools==
 {|
 ! Tool
-! Download
+! Source
 ! Function
 ! Notes
 |-
@@ -22,6 +22,11 @@ There are countless tools that can be used to make a sprite, with the only crite
 | [https://github.com/sosuke3/ZSpriteTools/releases ZST] (WIP)
 | All-in-one tool
 | Windows <code>EXE</code>
+|-
+| Animation Viewer
+| [http://toolewd.net/alttp/ Too Lewd]
+| Web-based animation viewer
+| Requires Internet access
 |}
 
 ==Image editors==
