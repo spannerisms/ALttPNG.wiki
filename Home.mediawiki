@@ -1,3 +1,6 @@
+==Start with this==
+* [[Create Link Sprites with PNGs]]
+
 ==Guides==
 # [[Spriting tools]]
 # [[Making a palette]]
@@ -6,4 +9,3 @@
 
 ==Quick and dirty==
 * [[8x8 block palette format]]
-* [[Create Link Sprites with PNGs]]
