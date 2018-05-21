@@ -10,6 +10,8 @@ Each palette has 1 meta-color and 15 sprite colors. When Link obtains a mail upg
 The meta-color labelled <code>0</code> is an explicitly transparent pixel. While every pixel holding a color not used by your palettes will be deleted, this color is marked as such specifically.
 ::'''Question: ''Can I use black to make something transparent in one mail but not another?'''''
 :::''Answer: '''No.''' Transparency is defined by the index, not the color. A pixel is either visible for all mails, or visible for none.''
+::'''Question: ''Can I use pure black in my palette without it being transparent?'''''
+:::''Answer: '''Yes.''' Transparency is defined by the index, not the color. However, the default for a transparent background is usually <code>rgba(0,0,0,0)</code>. You will need to add another layer of a different color. It doesn't even need to be fully opaque. You can set it completely transparent, as long as its RGB color coordinates aren't <code>{0,0,0}</code>.''
 
 The meta-colors labelled <code>G</code> and <code>M</code> are overwrite values for lift upgrades. When Link obtains the power gloves or titans mitts, the indices <code>Green-D</code>, <code>Blue-D</code>, and <code>Red-D</code> will be completely replaced with the colors <code>G</code> or <code>M</code>, respectively. Glove colors overwrite the palette ''after'' a mail does; as such, the colors you place directly at index <code>D</code> will only appear with 0 lift upgrades.
 ::'''Question: ''Can I still make the hands progressive with mail?'''''
