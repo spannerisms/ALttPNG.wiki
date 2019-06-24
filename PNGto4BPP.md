@@ -9,7 +9,7 @@
       <li>Palette options
         <ul>
           <li>ASCII-formatted <code>.pal</code> (See <a href="/fatmanspanda/PNGto4BPP/tree/master/examples/palettes/">examples</a> for GIMP (includes Krita), Graphics Gale, Paint.NET)</li>
-          <li>Binary-formatted <code>.pal</code> (For YY-CHR)</li>
+<!--          <li>Binary-formatted <code>.pal</code> (For YY-CHR)</li>-->
           <li>Read the last block in a the <code>.png</code> for an 8x8 arrangement of the intended indexed palette (<a href="/fatmanspanda/ALttPNG/wiki/PNGto4BPP Palette Format">example</a>)</li>
         </ul>
       </li>
