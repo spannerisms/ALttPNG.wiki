@@ -18,6 +18,11 @@ There are countless tools that can be used to make a sprite, with the only crite
 | Sprite Filter
 | Messes up sprites with funny methods
 |-
+| SpriteAnimator
+| [https://github.com/Artheau/SpriteAnimator/releases SpriteAnimator]
+| All-in-one tool
+| Windows <code>EXE</code>, Linux binary, MacOSX binary
+|-
 | ZSpriteTools
 | [https://github.com/sosuke3/ZSpriteTools/releases ZST] (WIP)
 | All-in-one tool

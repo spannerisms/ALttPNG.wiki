@@ -2,6 +2,7 @@ There are countless ways to complete the process of drawing a full sprite sheet,
 
 ==Tools==
 * [https://github.com/fatmanspanda/ALttPNG/releases '''SpriteAnimator'''] - Sprite animation tool with various customizations and a cell lookup tool; ([https://github.com/fatmanspanda/SpriteAnimator/blob/master/README.md readme])
+* [https://github.com/Artheau/SpriteSomething/releases '''SpriteSomething'''] - includes a sprite animation function
 * [https://github.com/sosuke3/ZSpriteTools/releases '''ZSpriteTools'''] - includes a sprite animation function
 
 ==Tips==

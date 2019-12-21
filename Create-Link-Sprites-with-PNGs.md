@@ -1,18 +1,21 @@
 # Easy Create Link Sprites With .pngs
 
 ## Necessary Downloads
-**We’re assuming GIMP here, you can use any image-editing program but we have a limited supply of the handy layered-template for Link**
-1. Download GIMP (image editing program) if you do not already have it: <https://www.gimp.org/>
-1. Download this .xcf file (GIMP template): <https://drive.google.com/file/d/1TH9qoozCtxEQ9WR5dyk359_SySlNrV1S/view?usp=sharing>
-1. Download ALttPNG (converts PNGs to .spr or patches .sfc files): <https://github.com/fatmanspanda/ALttPNG/releases>
+
+### We’re assuming GIMP here, you can use any image-editing program but we have a limited supply of the handy layered-template for Link
+
+1. Download [GIMP](http://www.gimp.org/) (image editing program) if you do not already have it
+1. Download this [.xcf file](https://drive.google.com/file/d/1TH9qoozCtxEQ9WR5dyk359_SySlNrV1S/view?usp=sharing) (GIMP template)
+1. Download [ALttPNG](https://github.com/fatmanspanda/ALttPNG/releases) (converts PNGs to .spr or patches .sfc files)
 1. ROM to patch - Use the Google (see “VT Generator Crash Course” for more information)
-1. Snes9x (emulator): <http://www.snes9x.com/downloads.php>
+1. [Snes9x](http://www.snes9x.com/downloads.php) (emulator)
 
 ## Optional Downloads
-1. Download SpriteAnimator to easily test your sprites without opening an emulator: <https://github.com/fatmanspanda/SpriteAnimator/releases>
+
+1. Download [SpriteAnimator](https://github.com/fatmanspanda/SpriteAnimator/releases) or [SpriteSomething](https://github.com/Artheau/SpriteSomething/releases) to easily test your sprites without opening an emulator
 
 ## Sprite Creation
-1. Let people know you’re working on a sprite! Add it to the “Sprites: In Progress” sheet here: <https://docs.google.com/spreadsheets/d/1tIDlgHgEiTTIOwNpaeTvaSxEUSuItPsm_Ay7KWWw5Mo/edit#gid=0>
+
 1. Open GIMP
 1. Open the .xcf file
 1. Note the bottom right corner: it is your sprite’s palette! Ensure all of the set of colors there matches the colors you use.
@@ -29,4 +32,3 @@
 1. If you patched a ROM, open it in Snes9x
 1. If you created an .spr file, open it in SpriteAnimator
 1. You’ve managed to finish your sprite! Congrats! To submit it for testing, let people in the Discord (A Link to the Past Randomizer -> #sprite-dev) know so someone can (hopefully) volunteer to test it
-
