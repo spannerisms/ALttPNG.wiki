@@ -2,7 +2,6 @@
 * [[Create Link Sprites with PNGs]]
 
 ==Guides==
-# [[Spriting tools]]
 # [[Making a palette]]
 # [[Drawing your sprite sheet]]
 # [[Finishing, testing, and submitting your sprite]]
