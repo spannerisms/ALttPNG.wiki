@@ -1,9 +1,7 @@
 There are countless ways to complete the process of drawing a full sprite sheet, and there is no single correct way. This article serves as a collection of tips and methods for going about the process.
 
 ==Tools==
-* [https://github.com/spannerisms/SpriteAnimator/releases '''SpriteAnimator'''] - Sprite animation tool with various customizations and a cell lookup tool
 * [https://github.com/Artheau/SpriteSomething/releases '''SpriteSomething'''] - includes a sprite animation function
-* [https://github.com/sosuke3/ZSpriteTools/releases '''ZSpriteTools'''] - includes a sprite animation function
 
 ==Tips==
 ===Use Link as a base===
