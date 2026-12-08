@@ -6,13 +6,12 @@
 
 1. Download [GIMP](http://www.gimp.org/) (image editing program) if you do not already have it
 1. Download this [.xcf file](https://drive.google.com/file/d/1TH9qoozCtxEQ9WR5dyk359_SySlNrV1S/view?usp=sharing) (GIMP template)
-1. Download [ALttPNG](https://github.com/fatmanspanda/ALttPNG/releases) (converts PNGs to .spr or patches .sfc files)
 1. ROM to patch - Use the Google (see “VT Generator Crash Course” for more information)
 1. [Snes9x](http://www.snes9x.com/downloads.php) (emulator)
 
 ## Optional Downloads
 
-1. Download [SpriteAnimator](https://github.com/fatmanspanda/SpriteAnimator/releases) or [SpriteSomething](https://github.com/Artheau/SpriteSomething/releases) to easily test your sprites without opening an emulator
+1. Download [SpriteAnimator](https://github.com/spannerisms/SpriteAnimator/releases) or [SpriteSomething](https://github.com/Artheau/SpriteSomething/releases) to easily test your sprites without opening an emulator
 
 ## Sprite Creation
 
