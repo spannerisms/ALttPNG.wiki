@@ -57,5 +57,5 @@ The color palettes in Link to the Past allot 15 bits to each color, or 5 bits fo
 ==Exporting==
 Tools have no way to tell how you want your sprite palette to work, so they must be provided with instructions on what to do. This can either be from a palette file created in another application, or from the image itself.
 
-* For example palettes for specific tools, see the [https://github.com/fatmanspanda/PNGto4BPP/tree/master/examples/palettes PNGto4BPP repository's examples/palettes folder].
+* For example palettes for specific tools, see the [https://github.com/spannerisms/PNGto4BPP/tree/master/examples/palettes PNGto4BPP repository's examples/palettes folder].
 * For documentation of the format used for extracting a palette, see [[8x8 block palette format|this article]].
